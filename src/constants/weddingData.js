@@ -1,0 +1,51 @@
+export const WEDDING_DATA = {
+  groom: "Bhavay",
+  bride: "Yashi",
+  groomFullName: "Bhavay Arora",
+  brideFullName: "Yashi Saini",
+  hashtag: "#BhavayKoMilGayiYashi",
+  groomParents: "Mrs. Sonia Arora & Mr. Yogesh Arora",
+  brideParents: "Mrs. Lata Saini & Mr. Jai Bhagwan Saini",
+  introMessage: "With love and blessings",
+  withText: "&",
+  togetherText: "",
+  requestText: "REQUEST THE HONOUR OF YOUR PRESENCE",
+  datesSummary: "18 JANUARY 2027 • NEW DELHI",
+  weddingDateFormatted: "18TH JANUARY 2027",
+  weddingDayOfWeek: "MONDAY",
+  weddingTimeFormatted: "",
+  targetTimestamp: new Date("2027-01-18T00:00:00+05:30").getTime(),
+  welcomeMessage: "With the blessings of Mrs. Laxmi Arora W/o Late Mr. Mahesh Arora, we cordially invite you to celebrate the wedding ceremony of their beloved grandson Bhavay S/o Mrs. Sonia Arora & Mr. Yogesh Arora with Yashi D/o Mrs. Lata Saini & Mr. Jai Bhagwan Saini.",
+  contacts: [
+    { name: "Yogesh Arora", role: "Groom's Father", phone: "9810228489", whatsapp: "919810228489" },
+    { name: "Brijesh Arora", role: "Bade Papa", phone: "9654065406", whatsapp: "919654065406" },
+  ],
+  venues: [
+    {
+      id: "orana-aurnum",
+      date: "18 January 2027",
+      name: "Orana Aurnum",
+      address: "Mayapuri, New Delhi",
+      maps: "https://www.google.com/maps/search/?api=1&query=Orana+Aurnum+Mayapuri+New+Delhi",
+    },
+  ],
+  events: [
+    { id: "wedding", image: "wedding.jpg" },
+  ],
+};
+
+export const SCRATCH_PALETTE = {
+  gradStart: "#fff0f3",
+  gradMid: "#d98fa5",
+  gradEnd: "#a84d6c",
+  speckLightRgb: "255, 240, 243",
+  speckMidRgb: "220, 155, 173",
+  speckDarkRgb: "168, 77, 108",
+  sparkleRgb: "255, 248, 232",
+  revealBg: "#ffffff",
+  heartBorder: "#b87948",
+  titleColor: "#963f5d",
+  dateColor: "#58313d",
+  dayColor: "#963f5d",
+  timeColor: "#58313d",
+};
